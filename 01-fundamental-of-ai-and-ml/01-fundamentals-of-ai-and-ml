@@ -1,0 +1,57 @@
+# AWS Artificial Intelligence Services
+
+AWS provides pre-trained AI services that allow developers
+to use artificial intelligence without training their own
+machine learning models.
+
+| AWS Service | Main Purpose |
+|---|---|
+| Amazon Rekognition | Image and video analysis |
+| Amazon Textract | Extract text, forms and tables from documents |
+| Amazon Comprehend | Natural language processing (NLP) |
+| Amazon Lex | Build conversational chatbots |
+| Amazon Transcribe | Speech to text |
+| Amazon Polly | Text to speech |
+| Amazon Kendra | Intelligent enterprise search |
+| Amazon Personalize | Personalized recommendations |
+| Amazon Translate | Language translation |
+| Amazon Fraud Detector | Fraud detection |
+| SageMaker Ground Truth | Data labeling |
+| Amazon Bedrock | Build generative AI applications |
+| Amazon SageMaker AI | Build, train and deploy ML models |
+
+## Amazon Rekognition
+
+- Object detection and labeling
+- Facial detection and comparison
+- Text detection in images
+- Content moderation
+- Image and video analysis
+
+## Amazon Comprehend
+
+- Sentiment analysis
+- Entity recognition
+- Key phrase extraction
+- Personally identifiable information (PII) detection
+
+## Combining AWS AI Services
+
+Amazon Textract extracts text from documents.
+
+Amazon Comprehend analyzes the extracted text to identify
+entities, sentiment and other information.
+
+## Amazon SageMaker AI
+
+A fully managed service that supports the machine learning
+lifecycle:
+
+- Data preparation
+- Data labeling
+- Model training
+- Model evaluation
+- Model deployment
+- Model monitoring
+
+SageMaker JumpStart also provides pre-trained models.
