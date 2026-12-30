@@ -59,6 +59,85 @@ Training is the process of learning patterns from data. Inference is the use of 
 | Real-time inference | Providing a prediction with low latency when a request arrives. | A live fraud-detection or image-classification application |
 
 Batch inference is not necessarily more accurate than real-time inference. The distinction is mainly about latency, throughput and how the workload is processed.
+# Data Types and Machine Learning Concepts
+
+## Data Types and AWS Storage
+
+| Data Type | AWS Services |
+|---|---|
+| Structured data | Amazon RDS, Amazon Redshift, Amazon S3 |
+| Semi-structured data | Amazon DynamoDB, Amazon DocumentDB, Amazon S3 |
+| Unstructured data | Amazon S3 |
+| Time-series data | Amazon RDS, Amazon S3 |
+
+- Structured data: organized into rows and columns.
+- Semi-structured data: JSON and XML files.
+- Unstructured data: images, videos, audio and text documents.
+- Time-series data: observations recorded over time.
+
+Amazon S3 provides scalable object storage and is commonly
+used to store datasets and model artifacts.
+
+## Inference
+
+Inference is the process of using a trained model to make
+predictions on new data.
+
+- Real-time inference: provides predictions with low latency.
+- Batch inference: processes a large amount of data without
+  requiring an immediate response.
+
+Model artifacts contain files and learned parameters
+produced during model training.
+
+## Machine Learning Concepts
+
+- Overfitting: the model performs well on training data
+  but poorly on unseen data.
+- Underfitting: the model is too simple to learn important
+  patterns in the data.
+- Bias: systematic assumptions or tendencies that can lead
+  to inaccurate or unfair predictions.
+
+## Reinforcement Learning
+
+An agent learns by interacting with an environment and
+receiving rewards or penalties.
+
+Example: AWS DeepRacer.
+
+## Traditional Machine Learning vs Deep Learning
+
+| Traditional ML | Deep Learning |
+|---|---|
+| Often uses structured data | Works well with complex and unstructured data |
+| Often requires manual feature engineering | Can automatically learn features |
+| Generally requires fewer computational resources | Generally requires more computational resources |
+
+## Neural Networks
+
+Neural networks are inspired by the human brain.
+
+They consist of:
+- Input layer
+- Hidden layers
+- Output layer
+
+During training, weights are adjusted to reduce prediction
+errors.
+
+## Computer Vision
+
+Computer vision enables machines to analyze and understand
+visual information.
+
+Deep learning models can automatically learn relevant
+features from images.
+
+Examples:
+- Image classification
+- Object detection
+- Facial recognition
 
 ## Key Takeaways
 
