@@ -1,0 +1,92 @@
+# Data Preparation and Feature Engineering
+
+## Data Processing
+
+Data preparation is an important stage of the machine
+learning lifecycle.
+
+Collect Data → Preprocess Data → Feature Engineering
+
+### 1. Data Collection
+
+- Identify relevant data sources.
+- Collect and ingest data.
+- Use ETL (Extract, Transform, Load).
+- Label data when required.
+
+### 2. Data Preprocessing
+
+- Perform Exploratory Data Analysis (EDA).
+- Clean and normalize data.
+- Handle missing values and duplicates.
+- Split the dataset into training, validation and test sets.
+
+Example of data splitting:
+
+| Dataset | Percentage | Purpose |
+|---|---|---|
+| Training | 80% | Train the model |
+| Validation | 10% | Tune and validate the model |
+| Testing | 10% | Evaluate final model performance |
+
+The split ratio may vary depending on the project.
+
+### 3. Feature Engineering
+
+Feature engineering involves creating, selecting and
+transforming relevant features for a machine learning model.
+
+Reducing unnecessary features can:
+- Reduce computational requirements.
+- Reduce training time and costs.
+- Reduce the risk of overfitting.
+
+## AWS Services for Data Preparation
+
+### AWS Glue
+
+A fully managed, serverless data integration service.
+
+- Supports ETL processes.
+- Provides built-in data transformations.
+- Includes the AWS Glue Data Catalog.
+
+The Data Catalog stores metadata, such as data location
+and schema, rather than the underlying dataset.
+
+### AWS Glue DataBrew
+
+A visual, no-code data preparation tool.
+
+- Explore and clean data.
+- Normalize and transform data.
+- Evaluate data quality.
+- Provides hundreds of built-in transformations.
+
+### Amazon SageMaker Ground Truth
+
+A data labeling service that supports the creation of
+labeled datasets for machine learning.
+
+### Amazon SageMaker Canvas
+
+A visual, no-code tool for preparing data and building
+machine learning models.
+
+Through Data Wrangler, users can:
+- Clean and transform data.
+- Visualize and analyze datasets.
+- Explore data quality.
+- Perform feature engineering.
+- Use built-in data transformations.
+
+### Amazon SageMaker Feature Store
+
+A centralized repository for machine learning features.
+
+It allows users to:
+- Store and retrieve features.
+- Discover and share features.
+- Reuse features across ML projects.
+- Manage access to features.
+- Support training and inference.
